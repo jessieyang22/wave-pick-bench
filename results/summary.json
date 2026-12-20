@@ -1,0 +1,37 @@
+{
+  "data": {
+    "fit_lines": 476041,
+    "test_lines": 518383,
+    "test_orders": 20538,
+    "test_days": 305,
+    "skus": 4773,
+    "slots": 5120,
+    "test_lines_new_sku_share": 0.19139130719950306
+  },
+  "cap_lines": 60,
+  "baseline": {
+    "config": "random slotting, one order per tour, S-shape",
+    "m_per_line": 30.68
+  },
+  "batching_only_cut_pct": 36.5,
+  "fifo_batching_only_cut_pct": 27.0,
+  "slotting_only_cut_pct": 34.7,
+  "routing_only_cut_pct": 21.2,
+  "best_honest": {
+    "config": "monthly_aisle, seed, largest_gap",
+    "m_per_line": 11.73,
+    "cut_pct": 61.8
+  },
+  "best_lookahead": {
+    "config": "oracle_aisle, seed, largest_gap",
+    "m_per_line": 9.9,
+    "cut_pct": 67.7
+  },
+  "static_vs_monthly_seed_sshape": {
+    "static_aisle": 13.03,
+    "monthly_aisle": 12.83,
+    "oracle_aisle": 10.04
+  },
+  "random_seed_max_spread_pct": 1.92,
+  "runtime_s": 39.2
+}
